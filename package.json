@@ -1,0 +1,35 @@
+{
+  "name": "rk-filestorage-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "dev:web": "vite",
+    "build": "tsc && vite build",
+    "build:desktop": "tauri build",
+    "build:mac": "tauri build --target universal-apple-darwin",
+    "build:android": "tauri android build --target aarch64 --apk",
+    "build:ios": "tauri ios build",
+    "build:all": "npm run build:desktop && npm run build:mac && npm run build:android && npm run build:ios",
+    "build:win": "npm run build:desktop && npm run build:android",
+    "build:android-debug": "tauri android build --debug --target aarch64 --apk",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-opener": "^2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "~6.0.3",
+    "vite": "^6.4.6"
+  }
+}
