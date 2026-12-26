@@ -166,3 +166,11 @@ npm run dev
 Inventory results remain in memory for the current session. Protected file paths are stored locally for use across app restarts.
 
 The app requires confirmation before deleting files. However, always review selected paths and retain backups. Protected items are blocked in the native Rust deletion commands, not only by the interface.
+
+## License
+
+Copyright (c) 2026 Rahul Kumar.
+
+RK FileStorage Explorer is source-available software. Personal use, non-commercial use, educational use, and internal evaluation may use, copy, modify, and contribute to the software under the terms in [LICENSE.md](LICENSE.md).
+
+Commercial use requires a paid annual commercial license. The standard annual commercial fee is USD 10,000 per year. Contact Rahul Kumar for commercial licensing.
