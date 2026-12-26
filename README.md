@@ -36,6 +36,7 @@ cargo --version
 Open **Developer PowerShell for VS 2022**.
 
 ```powershell
+# cd the folder where the repo is stored
 cd E:\fileManager
 npm install
 npm run dev
